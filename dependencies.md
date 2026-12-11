@@ -1,4 +1,4 @@
-[dependencies]
+# Dependencies 
 Git
 Python
 GitPython
