@@ -12,8 +12,8 @@ Game = "Deadlock"
 
 print("Now making subdirectories for config presets")
 
-os.mkdir(rf"C:\Users\{user}\Documents\{Game_Config}")
-os.mkdir(rf"C:\Users\{user}\Documents\{Game_Config}\{Game}")
+os.makedirs(rf"C:\Users\{user}\Documents\{Game_Config}", exist_ok=True)
+os.makedirs(rf"C:\Users\{user}\Documents\{Game_Config}\{Game}", exist_ok=True)
 
 remote_url = "https://github.com/Vex540/Deadlock-Config-Swapper"
 local_path = rf"C:\Users\{user}\Downloads\cloned_repo"
