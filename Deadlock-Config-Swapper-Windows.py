@@ -26,13 +26,15 @@ print(
 source_of_potato_folder = rf"C:\Users\{user}\Downloads\cloned_repo\PotatoConfig"
 source_of_default_folder = rf"C:\Users\{user}\Downloads\cloned_repo\DefaultConfig"
 
-destination_of_potato_folder = rf"C:\Users\{user}\Documents\{Game_Config}\{Game}"
-destination_of_default_folder = rf"C:\Users\{user}\Documents\{Game_Config}\{Game}"
+destination_of_potato_folder = rf"C:\Users\{user}\Documents\{Game_Config}\{Game}\PotatoConfig"
+destination_of_default_folder = rf"C:\Users\{user}\Documents\{Game_Config}\{Game}\DefaultConfig"
 
 final_destination_of_potato_config = shutil.copytree(
-    source_of_potato_folder, destination_of_potato_folder)
+    source_of_potato_folder, destination_of_potato_folder, dirs_exist_ok=True)
 final_destination_of_default_config = shutil.copytree(
-    source_of_default_folder, destination_of_default_folder)
+    source_of_default_folder,
+    destination_of_default_folder,
+    dirs_exist_ok=True)
 print("config presets moved successfully, removing leftover from git repo.")
 
 
