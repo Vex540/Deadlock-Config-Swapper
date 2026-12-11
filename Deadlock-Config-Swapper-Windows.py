@@ -115,3 +115,5 @@ elif config_choice == "default":
 
     shutil.copyfile(source_gameinfo, destination_gameinfo)
     shutil.copyfile(source_video, destination_video)
+
+    print("Configs have been successfully moved!")
