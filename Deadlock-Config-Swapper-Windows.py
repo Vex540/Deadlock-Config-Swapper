@@ -29,9 +29,9 @@ source_of_default_folder = rf"C:\Users\{user}\Downloads\cloned_repo\DefaultConfi
 destination_of_potato_folder = rf"C:\Users\{user}\Documents\{Game_Config}\{Game}"
 destination_of_default_folder = rf"C:\Users\{user}\Documents\{Game_Config}\{Game}"
 
-final_destination_of_potato_config = shutil.move(source_of_potato_folder,
+final_destination_of_potato_config = shutil.copy(source_of_potato_folder,
                                                  destination_of_potato_folder)
-final_destination_of_default_config = shutil.move(
+final_destination_of_default_config = shutil.copy(
     source_of_default_folder, destination_of_default_folder)
 print("config presets moved successfully, removing leftover from git repo.")
 
