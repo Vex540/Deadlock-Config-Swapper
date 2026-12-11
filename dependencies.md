@@ -1,0 +1,5 @@
+[dependencies]
+Git
+Python
+GitPython
+
