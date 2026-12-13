@@ -3,12 +3,10 @@
 # This script assumes your steam library is on your C drive, when I figure out how to implement it working with Steam libraries on a second drive, I will.
 
 ### For Windows 
-your current gameinfo.gi file will most likely be at the following path: C:\Program Files (x86)\Steam\steamapps\common\Deadlock\game\core
  Your current video.txt file will most likely be at the following path: C:\Program Files (x86)\Steam\userdata\YourSteamIDHere\1422450\local\cfg
 
  ### For Linux
- your current gameinfo.gi file will most likely be at the following path ~/.steam/steam/steamapps/common/Deadlock/game/core
- your current video.txt file will most likely be at the following path ~/.steam/steam/userdata/YourSteamIDHere/local/cfg
+ your current video.txt file will most likely be at the following path ~/.steam/steam/userdata/YourSteamIDHere/local/cfg for a native steam installs, ~/.var/app/come.valvesoftware.Steam/data/Steam/userdata/YourSteamIDHere/local/cfg for flatpak installs, and ~/snap/steam/common/.local/share/Steam/userdata/YourSteamIDHere/local/cfg for snap installs. 
  
 This is just a fun project I decided to make since I change my Deadlock configs quite often, I might eventually add a gui for ease of use for those who aren't comfortable or knowledgable in moving files around their pc.
 
@@ -23,6 +21,14 @@ Documents/
 │  │  ├─ DefaultConfig/
 │  │  │  ├─ gameinfo.gi
 │  │  │  ├─ video.txt
+
+
+
+## Todo:
+
+- [x] Remove steam library hard coded to C drive
+- [ ] Add feature to type steam vanity name and have it pick the correct userdata folder for you
+
 
 
 
