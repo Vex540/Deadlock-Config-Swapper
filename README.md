@@ -1,7 +1,5 @@
 # **BEFORE YOU RUN THIS SCRIPT, BACK UP YOUR CURRENT gameinfo.gi and video.txt files!!!!**
 
-# This script assumes your steam library is on your C drive, when I figure out how to implement it working with Steam libraries on a second drive, I will.
-
 ### For Windows 
  Your current video.txt file will most likely be at the following path: C:\Program Files (x86)\Steam\userdata\YourSteamIDHere\1422450\local\cfg
 
