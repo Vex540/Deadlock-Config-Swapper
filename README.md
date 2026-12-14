@@ -26,6 +26,7 @@ Documents/
 
 - [x] Remove steam library hard coded to C drive
 - [ ] Add feature to type steam vanity name and have it pick the correct userdata folder for you
+- [ ] Add feature to give the user the choice to add their own config instead of taking the presets provided
 
 
 
