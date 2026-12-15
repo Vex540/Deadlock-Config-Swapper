@@ -82,7 +82,7 @@ config_choice = input("").strip().lower()
 if config_choice == "potato":
     source_gameinfo = Path(
         rf"{home_dir}/Documents/GameConfigs/Deadlock/PotatoConfig/gameinfo.gi")
-    destination_gameinfo = Path(f"{game_path}/gameinfo.gi")
+    destination_gameinfo = Path(f"{game_path}/game/core/gameinfo.gi")
     source_video = Path(
         rf"{home_dir}/Documents/GameConfigs/Deadlock/PotatoConfig/video.txt")
     destination_video = Path(rf"{selected}/1422450/local/cfg/video.txt")
@@ -94,7 +94,7 @@ elif config_choice == "default":
     source_gameinfo = Path(
         rf"{home_dir}/Documents/GameConfigs/Deadlock/DefaultConfig/gameinfo.gi"
     )
-    destination_gameinfo = Path(f"{game_path}/gameinfo.gi")
+    destination_gameinfo = Path(f"{game_path}/game/core/gameinfo.gi")
 
     source_video = Path(
         rf"{home_dir}/Documents/GameConfigs/Deadlock/DefaultConfig/video.txt")
