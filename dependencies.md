@@ -1,5 +1,0 @@
-# Dependencies 
-Git,
-Python,
-GitPython,
-

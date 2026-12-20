@@ -65,7 +65,7 @@ while True:
     index = int(answer)
     if not 1 <= index <= len(choice_of_steam_account):
         print(
-            f"Please enter a number between 1 and {len(choice-of_steam_account)}."
+            f"Please enter a number between 1 and {len(choice_of_steam_account)}."
         )
         continue
 
